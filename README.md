@@ -13,8 +13,8 @@ Deepslate Haste is a Fabric mod that allows players to instantly mine Deepslate 
 
 ## 🧭 Version
 
-- Current version: **2.0.1**
-- Minecraft Version: **26.3**
+- Current version: **2.0.2**
+- Minecraft Version: **26.4+**
 - Loader: **Fabric**
 - You can download the Mod here: [Deepslate Haste Mod](https://modrinth.com/datapack/deepslate-haste)
 
